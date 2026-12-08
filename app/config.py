@@ -98,7 +98,7 @@ def load():
         login=int(login),
         password=_get("MT5_PASSWORD", required=True),
         server=_get("MT5_SERVER", "Headway-Demo"),
-        server_address=_get("MT5_SERVER_ADDRESS", "mt5.demo.trade-hw.online"),
+        server_address=_get("MT5_SERVER_ADDRESS", ""),
         tg_token=_get("TELEGRAM_BOT_TOKEN", required=True),
         tg_chat=_get("TELEGRAM_CHAT_ID", required=True),
         tg_viewers=_ids("TELEGRAM_VIEWER_IDS"),
@@ -120,4 +120,3 @@ def load():
         terminal_path=_get("MT5_TERMINAL_PATH",
                            r"C:\Program Files\MetaTrader 5\terminal64.exe"),
     )
-    
